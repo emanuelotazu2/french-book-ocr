@@ -1,0 +1,13 @@
+# Scans and OCR output of the book are copyrighted: never commit them.
+data/
+*.pdf
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+# (the synthetic example in example/ is the only image kept)
+*.png
+!example/*.png
+.DS_Store
+.idea/
+__pycache__/
