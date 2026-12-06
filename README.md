@@ -13,7 +13,7 @@ example.
 
 - **Scanned the physical book by hand**, page by page.
 - **Wrote the code** for the three steps below (Python and R).
-- **Proofread the OCR output by hand** to check that the text was correct.
+- **Proofread the OCR output by hand** against the physical book to check that the text was correct.
 
 The work was done on my own.
 
